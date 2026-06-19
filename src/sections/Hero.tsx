@@ -69,6 +69,20 @@ export const Hero = () => {
           Let&apos;s work together
         </Button>
       </div>
+
+
+
+
+
+ <div className="c-space absolute bottom-7 left-0 right-0 z-10 w-full">
+        <Button
+          isBeam
+          containerClass="sm:w-fit w-full sm:min-w-96"
+          href="https://drive.google.com/file/d/14RppIro1_J0BU2ZZWXk5PB0rO7ndC-6U/view?usp=sharing"
+        >
+          Resume
+        </Button>
+      </div>
     </section>
   );
 };
