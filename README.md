@@ -59,16 +59,19 @@ threejs-portfolio/
       |--- ReactLogo.tsx
       |--- Rings.tsx
       |--- Target.tsx
+      |--- WhatsAppWidget.tsx
     |-- constants/
       |--- index.ts
     |-- lib/
       |--- utils.ts
     |-- sections/
       |--- About.tsx
+      |--- Approach.tsx
       |--- Clients.tsx
       |--- Contact.tsx
       |--- Experience.tsx
       |--- Footer.tsx
+      |--- GithubStats.tsx
       |--- Hero.tsx
       |--- Navbar.tsx
       |--- Projects.tsx
